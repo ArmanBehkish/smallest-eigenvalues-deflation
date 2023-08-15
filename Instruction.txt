@@ -1,0 +1,8 @@
+The main code of the free HW on deflation method is in smallest_with_deflation.m
+file as a function.
+
+to test the code run: HW_3 which generates a test matrix and call the function
+and plot the results.
+
+other files are power_method.m and inverse_power.shift.m
+
